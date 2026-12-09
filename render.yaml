@@ -9,6 +9,6 @@ services:
     healthCheckPath: /health
     envVars:
       - key: GENESYS_TRUNK_ID
-        value: trmum1d82abbc82cd0dde5591a1l
+        value: trmum1ba9baebf570d8bd6a21a2n
       - key: SHARED_SECRET
         generateValue: true

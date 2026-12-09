@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: exotel-genesys-bridge
+    runtime: node
+    plan: starter
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: GENESYS_TRUNK_ID
+        value: trmum1d82abbc82cd0dde5591a1l
+      - key: SHARED_SECRET
+        generateValue: true
